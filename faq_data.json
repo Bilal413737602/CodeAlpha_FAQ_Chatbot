@@ -1,0 +1,122 @@
+[
+    {
+        "question": "How can I place an order?",
+        "answer": "You can place an order by adding items to your cart and completing the checkout process."
+    },
+    {
+        "question": "How do I track my order?",
+        "answer": "You can track your order from the 'My Orders' section using your tracking number."
+    },
+    {
+        "question": "What payment methods do you accept?",
+        "answer": "We accept Visa, MasterCard, PayPal, JazzCash, and EasyPaisa."
+    },
+    {
+        "question": "Can I cancel my order?",
+        "answer": "Yes, you can cancel your order before it has been shipped."
+    },
+    {
+        "question": "How do I return a product?",
+        "answer": "You can request a return within 7 days from your order history."
+    },
+    {
+        "question": "How long does shipping take?",
+        "answer": "Shipping usually takes between 3 and 7 business days."
+    },
+    {
+        "question": "Do you offer free shipping?",
+        "answer": "Yes, free shipping is available on orders above $50."
+    },
+    {
+        "question": "Can I change my delivery address?",
+        "answer": "Yes, you can change the delivery address before your order is dispatched."
+    },
+    {
+        "question": "What if my order arrives damaged?",
+        "answer": "Please contact customer support immediately with photos of the damaged product."
+    },
+    {
+        "question": "How can I contact customer support?",
+        "answer": "You can contact us via email, live chat, or our customer support hotline."
+    },
+    {
+        "question": "Do you provide cash on delivery?",
+        "answer": "Yes, cash on delivery is available in selected cities."
+    },
+    {
+        "question": "Can I exchange a product?",
+        "answer": "Yes, exchanges are allowed within 7 days if the product is unused."
+    },
+    {
+        "question": "How do I reset my account password?",
+        "answer": "Click on 'Forgot Password' on the login page and follow the instructions."
+    },
+    {
+        "question": "How can I create an account?",
+        "answer": "Click on the Sign Up button and fill in your personal details."
+    },
+    {
+        "question": "Can I order without creating an account?",
+        "answer": "Yes, guest checkout is available."
+    },
+    {
+        "question": "What is your refund policy?",
+        "answer": "Refunds are processed within 5 to 7 business days after the returned item is approved."
+    },
+    {
+        "question": "How do I apply a discount coupon?",
+        "answer": "Enter your coupon code during checkout in the coupon field."
+    },
+    {
+        "question": "Do you ship internationally?",
+        "answer": "Yes, international shipping is available for selected countries."
+    },
+    {
+        "question": "Can I save products to my wishlist?",
+        "answer": "Yes, logged-in users can save products to their wishlist."
+    },
+    {
+        "question": "How do I check product availability?",
+        "answer": "Product availability is displayed on every product page."
+    },
+    {
+        "question": "How can I update my profile information?",
+        "answer": "Go to your account settings and edit your profile information."
+    },
+    {
+        "question": "Why was my payment declined?",
+        "answer": "Your payment may be declined due to insufficient funds or incorrect card details."
+    },
+    {
+        "question": "Can I pay using PayPal?",
+        "answer": "Yes, PayPal payments are supported."
+    },
+    {
+        "question": "How do I subscribe to your newsletter?",
+        "answer": "Enter your email address in the newsletter subscription section."
+    },
+    {
+        "question": "How can I unsubscribe from promotional emails?",
+        "answer": "Click the unsubscribe link provided at the bottom of our emails."
+    },
+    {
+        "question": "Do your products come with a warranty?",
+        "answer": "Warranty availability depends on the product and is listed on the product page."
+    },
+    {
+        "question": "Can I review products?",
+        "answer": "Yes, customers can leave reviews after purchasing a product."
+    },
+    {
+        "question": "What should I do if I receive the wrong item?",
+        "answer": "Contact customer support and we'll arrange a replacement."
+    },
+    {
+        "question": "How can I view my previous orders?",
+        "answer": "Log in and open the 'My Orders' section."
+    },
+    {
+        "question": "Can I have multiple delivery addresses?",
+        "answer": "Yes, you can save multiple delivery addresses in your account."
+    }
+]
